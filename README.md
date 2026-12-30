@@ -1,4 +1,4 @@
-# Pogo Scanner game data
+# PoGo Box game data
 
 Built every 3 hours by `scripts/build-data.mjs` on the `main` branch. Don't edit these files by hand.
 
