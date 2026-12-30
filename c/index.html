@@ -1,66 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pokémon collection</title>
-<meta name="description" content="A Pokémon GO collection shared from PoGo Box">
-<meta property="og:title" content="A Pokémon GO collection">
-<meta property="og:description" content="A Pokémon GO collection shared from PoGo Box">
-<meta property="og:type" content="website">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#4A2F1B">
-<link rel="icon" href="../icon.svg">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preload" href="../fonts/overpass-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script>
-  // Before anything shows, so a dark page never flashes light.
-  (function () {
-    var set = null; try { set = localStorage.getItem("pgs-share-look"); } catch (e) {}
-    document.documentElement.dataset.theme = set || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-  })();
-</script>
-</head>
-<body>
-<header class="bar">
-  <nav class="site"><a class="home" href="../"><img src="../icon.svg" alt="" width="30" height="30">PoGo Box</a><a href="https://discord.gg/pSreBnCVXF">Discord</a></nav>
-  <div class="name"><h1 id="title">Loading…</h1><p id="subtitle"></p></div>
-  <div class="find" id="find" hidden>
-    <div class="search">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>
-      <input id="q" type="text" inputmode="search" enterkeyhint="search" placeholder="Name, type, move, 4*, cp2500-" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Search">
-      <button id="clearSearch" type="button" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>
-    </div>
-    <button id="filters" class="bar-btn" type="button" aria-label="Filters"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M2 5H22L14.500 13.500V21L9.500 18V13.500Z"/></svg><b id="filterCount" hidden></b></button>
-    <button id="more" class="bar-more" type="button" aria-label="More" aria-haspopup="menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2.200"/><circle cx="12" cy="12" r="2.200"/><circle cx="12" cy="19" r="2.200"/></svg></button>
-  </div>
-  <div class="chips" id="chips"></div>
-</header>
-
-<div class="tools" id="tools" hidden>
-  <div class="count"><strong id="count" aria-live="polite"></strong></div>
-  <div class="sorting"><button class="sort" id="sort" type="button" aria-haspopup="dialog"></button><button class="sort" id="order" type="button"></button></div>
-  <div class="views" id="views" role="radiogroup" aria-label="Layout"></div>
-</div>
-<div class="tools picking" id="picking" hidden>
-  <button class="plain" id="stopPicking" type="button" aria-label="Stop selecting"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>
-  <strong id="picked" aria-live="polite"></strong>
-  <button class="soft" id="pickAll" type="button"></button>
-</div>
-
-<main id="main">
-  <div class="scroller" id="scroller" tabindex="-1"></div>
-  <div class="pin" id="pin" hidden aria-hidden="true"></div>
-  <div class="rail" id="rail" role="slider" aria-label="Jump through the collection" aria-valuemin="0" aria-valuemax="100" tabindex="0" hidden><i></i></div>
-  <div class="sign" id="sign" hidden><strong></strong><span></span></div>
-  <div class="pane" id="pane" hidden></div>
-  <div class="empty" id="empty"><p id="emptyText"></p><button class="solid" id="clearAll" type="button" hidden>Clear search and filters</button></div>
-  <div class="actions" id="actions" hidden><button type="button" id="copyList">Copy list</button></div>
-</main>
-
-<div class="veil" id="veil" hidden><div class="panel" id="panel" role="dialog" aria-modal="true" tabindex="-1"></div></div>
-<noscript><p class="empty">This page needs JavaScript to show the collection.</p></noscript>
-<script type="module" src="viewer.js"></script>
-</body>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoGo Box</title>
+<link rel="canonical" href="https://dan1eltheman1el.github.io/pogo-box/c/">
+<!-- Moved. The rest of the link goes along: ?id= for shared collections, # for wishlists. -->
+<script>location.replace("https://dan1eltheman1el.github.io/pogo-box/c/" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://dan1eltheman1el.github.io/pogo-box/c/"></noscript>
+<p>This page moved to <a href="https://dan1eltheman1el.github.io/pogo-box/c/">PoGo Box</a>.</p>
 </html>
